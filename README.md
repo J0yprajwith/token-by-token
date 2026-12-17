@@ -4,7 +4,7 @@
 
 Free, animated, step-by-step lessons that open up the black box of LLM applications. **Beginner-friendly:** no maths or AI background needed. Every concept is a small scene: boxes for the user, your app, the model and the database, with data moving between them as you click **Next**. An inspector panel shows the real artifacts at each step: token IDs, vectors, prompts and JSON tool calls.
 
-🔗 **Live demo:** https://YOUR-PROJECT.vercel.app  <!-- replace after deploying -->
+🔗 **Live demo:** https://token-by-token-nine.vercel.app
 
 | # | Lesson | Level | Question it answers |
 |---|--------|-------|---------------------|
